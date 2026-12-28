@@ -1,0 +1,32 @@
+/* A locked page. The classes are set on the pane by src/panes.ts. */
+.ask-before-editing-locked .view-content * {
+    -webkit-user-modify: read-only !important;
+}
+
+.ask-before-editing-hide-properties .markdown-preview-view .metadata-container {
+    display: none;
+}
+
+/* Edited anyway: a banner in editing view, an orange pencil in reading view. */
+.ask-before-editing-unlocked .view-content > .markdown-source-view::before {
+    content: var(--ask-before-editing-banner);
+    padding: 8px 16px;
+    color: var(--text-warning);
+    background: var(--background-secondary);
+    border-bottom: 1px solid var(--background-modifier-border);
+    font-size: var(--font-ui-small);
+    text-align: center;
+}
+
+.ask-before-editing-unlocked .view-action > .lucide-edit-3 {
+    color: var(--text-warning);
+}
+
+/* On a phone, the header floats over the page and Obsidian pads the text below it: the banner takes that place. */
+.is-phone .ask-before-editing-unlocked .view-content > .markdown-source-view::before {
+    padding-top: calc(var(--view-top-spacing-markdown, 0px) + 8px);
+}
+
+.is-phone .mod-root .workspace-leaf-content.ask-before-editing-unlocked .view-content .markdown-source-view > .cm-editor > .cm-scroller {
+    padding-top: var(--size-4-4);
+}

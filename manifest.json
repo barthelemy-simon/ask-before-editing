@@ -1,0 +1,10 @@
+{
+  "id": "ask-before-editing",
+  "name": "Ask Before Editing",
+  "version": "1.0.0-beta.1",
+  "minAppVersion": "1.8.7",
+  "description": "Pages you mark with a property open in reading view and ask for confirmation before you edit their text. Their tasks, buttons and links keep working.",
+  "author": "Barthelemy Simon",
+  "authorUrl": "https://github.com/barthelemy-simon",
+  "isDesktopOnly": false
+}
